@@ -9,6 +9,7 @@ export interface GitHubProject {
 }
 
 const AUTHORED_GROUPS = [
+  { owner: 'jkeel-ai', title: 'jKeel.ai' },
   { owner: 'wpnuxt', title: 'WPNuxt' },
   { owner: 'harmonics-audio', title: 'Harmonics Audio' },
   { owner: 'vernaillen', title: 'Vernaillen' },
@@ -27,11 +28,12 @@ const HIDDEN_REPOS = new Set([
   'vernaillen/vernaillen-website',
   'wpnuxt/.github',
   'harmonics-audio/.github',
+  'jkeel-ai/.github',
 ])
 
 // GitHub orgs where the user is the sole/primary maintainer. Public, non-fork
 // repos in these orgs are treated as "authored" instead of "contributed".
-const MAINTAINED_ORGS = ['wpnuxt', 'harmonics-audio']
+const MAINTAINED_ORGS = ['wpnuxt', 'harmonics-audio', 'jkeel-ai']
 
 interface RepoNode {
   nameWithOwner: string
