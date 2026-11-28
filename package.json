@@ -18,35 +18,35 @@
     "check": "pnpm lint && pnpm typecheck && pnpm build"
   },
   "dependencies": {
-    "@astrojs/sitemap": "^3.7.4",
+    "@astrojs/sitemap": "^3.7.6",
     "@fft-visualizer/core": "^1.0.0",
     "@fontsource-variable/geist": "^5.3.0",
     "@fontsource-variable/geist-mono": "^5.3.0",
     "@fontsource/poppins": "^5.3.0",
-    "@iconify-json/lucide": "^1.2.154",
-    "@iconify-json/simple-icons": "^1.2.102",
+    "@iconify-json/lucide": "^1.2.160",
+    "@iconify-json/simple-icons": "^1.2.104",
     "@tailwindcss/vite": "^4.3.5",
     "@vernaillen/astro-footer": "^0.1.0",
-    "astro": "^7.4.11",
+    "astro": "^7.4.13",
     "astro-icon": "^1.2.0",
     "sharp": "^0.35.5",
     "tailwindcss": "^4.3.5"
   },
   "devDependencies": {
     "@astrojs/check": "^0.9.12",
-    "@astrojs/markdown-remark": "^7.3.8",
+    "@astrojs/markdown-remark": "^7.3.10",
     "@fontsource/geist": "^5.3.0",
     "@resvg/resvg-js": "^2.6.2",
     "@types/hast": "^3.0.5",
     "@types/mdast": "^4.0.4",
-    "eslint": "^10.14.0",
-    "eslint-plugin-astro": "^3.2.1",
-    "mdast-util-to-hast": "^13.2.1",
+    "eslint": "^10.15.0",
+    "eslint-plugin-astro": "^3.2.2",
+    "mdast-util-to-hast": "^13.2.2",
     "satori": "^0.63.2",
     "shiki": "^4.6.0",
     "typescript": "^6.0.3",
-    "typescript-eslint": "^8.72.2",
+    "typescript-eslint": "^8.74.0",
     "unist-util-visit": "^5.2.0"
   },
-  "packageManager": "pnpm@12.15.0"
+  "packageManager": "pnpm@12.23.0"
 }
