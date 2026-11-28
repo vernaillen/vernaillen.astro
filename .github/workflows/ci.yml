@@ -45,6 +45,7 @@ jobs:
       # Public value -- it is the URL the browser fetches the stream from.
       build-args: |
         PUBLIC_RADIO_URL=${{ vars.RADIO_ORIGIN_URL }}
+        BUILD_ID=${{ github.run_id }}-${{ github.run_attempt }}
       coolify-url: ${{ vars.COOLIFY_URL }}
       coolify-app-uuid: ${{ vars.COOLIFY_APP_UUID }}
     secrets: inherit
