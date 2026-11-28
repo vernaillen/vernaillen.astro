@@ -14,7 +14,11 @@ COPY . .
 # src/scripts/fft-demo-core.ts. The GitHub token (src/lib/github.ts, snapshot
 # fallback when absent) is a BuildKit secret so it never lands in a layer or
 # the build cache: `--secret id=github_token,env=GITHUB_TOKEN`.
+# A changed secret does not invalidate the layer cache, so without BUILD_ID a
+# re-run or a token change would reuse the old dist/ (stale GitHub data and
+# buildDate). ci.yml passes a value unique to each run.
 ARG PUBLIC_RADIO_URL
+ARG BUILD_ID
 RUN --mount=type=secret,id=github_token,env=GITHUB_TOKEN pnpm build
 
 FROM nginx:1.27-alpine
