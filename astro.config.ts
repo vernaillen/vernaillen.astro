@@ -5,6 +5,7 @@ import { defineConfig } from 'astro/config'
 import tailwindcss from '@tailwindcss/vite'
 import sitemap from '@astrojs/sitemap'
 import icon from 'astro-icon'
+import sentry from '@sentry/astro/integration'
 import vernaillenFooter from '@vernaillen/astro-footer'
 import { unified } from '@astrojs/markdown-remark'
 import { remarkImageAttrs, remarkLocalImages, remarkFftDemoBlock } from './src/lib/markdown'
@@ -91,6 +92,15 @@ export default defineConfig({
     }),
     pruneUnreferencedImageOriginals(),
     vernaillenFooter(),
+    // Static site: only the browser reports. Source maps upload when
+    // SENTRY_AUTH_TOKEN is set at build time and are skipped otherwise.
+    sentry({
+      enabled: { client: true, server: false },
+      org: 'harmonics-yj',
+      project: 'vernaillen-astro',
+      authToken: process.env.SENTRY_AUTH_TOKEN,
+      telemetry: false,
+    }),
   ],
   markdown: {
     shikiConfig: {

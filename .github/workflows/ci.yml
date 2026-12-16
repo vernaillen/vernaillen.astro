@@ -15,12 +15,17 @@ name: ci
 #   branch never sees a secret. This repository has no repository secrets.
 #              REGISTRY_USERNAME, REGISTRY_PASSWORD  registry on Coolify
 #              COOLIFY_TOKEN                         deploy permission
-#              BUILD_SECRETS                         github_token=<read-only PAT>;
+#              BUILD_SECRETS                         one id=value per line:
+#                                                    github_token=<read-only PAT>
+#                                                    sentry_auth_token=<org token>
 #                                                    mounted into the build, never
 #                                                    stored in a layer; branch
-#                                                    builds use the snapshot
+#                                                    builds use the snapshot and
+#                                                    skip the source map upload
 #   Variables: COOLIFY_URL, COOLIFY_APP_UUID         which app to redeploy
 #              RADIO_ORIGIN_URL                      public stream proxy URL
+#              SENTRY_DSN                            public Sentry DSN; unset
+#                                                    means no error reporting
 
 on:
   push:
@@ -46,6 +51,8 @@ jobs:
       build-args: |
         PUBLIC_RADIO_URL=${{ vars.RADIO_ORIGIN_URL }}
         BUILD_ID=${{ github.run_id }}-${{ github.run_attempt }}
+        PUBLIC_SENTRY_DSN=${{ vars.SENTRY_DSN }}
+        SENTRY_RELEASE=${{ github.sha }}
       coolify-url: ${{ vars.COOLIFY_URL }}
       coolify-app-uuid: ${{ vars.COOLIFY_APP_UUID }}
     secrets: inherit

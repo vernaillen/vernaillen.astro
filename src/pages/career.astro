@@ -38,6 +38,7 @@ const groups = CATEGORY_ORDER.map((category) => ({
               <div class="pl-6 border-l border-(--color-border)">
                 <p class="mb-1 text-sm font-medium text-(--color-text-muted)">{event.location}<span class="mx-1">&middot;</span>{event.date}</p>
                 <h3 class="text-lg font-semibold">{event.title}</h3>
+                <p class="text-md font-medium text-(--color-text-muted)">{event.description}</p>
                 <div class="mt-2 flex flex-wrap gap-1.5">
                   {event.stack.map((tech) => (
                     <span class="inline-flex items-center rounded-lg bg-vernaillen-500/10 px-1.5 py-1 text-[10px]/3 font-medium text-(--color-accent)">{tech}</span>
