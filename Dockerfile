@@ -19,7 +19,15 @@ COPY . .
 # buildDate). ci.yml passes a value unique to each run.
 ARG PUBLIC_RADIO_URL
 ARG BUILD_ID
-RUN --mount=type=secret,id=github_token,env=GITHUB_TOKEN pnpm build
+# Sentry: the DSN is public and baked into the browser bundle (no DSN, no
+# reporting); SENTRY_RELEASE tags events with the commit. The auth token is a
+# secret like the GitHub token and only uploads source maps; without it the
+# build skips the upload.
+ARG PUBLIC_SENTRY_DSN
+ARG SENTRY_RELEASE
+RUN --mount=type=secret,id=github_token,env=GITHUB_TOKEN \
+    --mount=type=secret,id=sentry_auth_token,env=SENTRY_AUTH_TOKEN \
+    pnpm build
 
 FROM nginx:1.27-alpine
 COPY nginx.conf /etc/nginx/conf.d/default.conf

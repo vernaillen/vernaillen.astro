@@ -31,7 +31,8 @@ events:
         icon: i-material-symbols-arrow-right-alt
         variant: soft
   - category: Freelance
-    title: Senior Full Stack Java Developer — Governmental citizen portal
+    title: Full Stack Java Lead Developer/AI Engineer
+    description: Governmental citizen portal & Integrations, AI harness & skills
     date: "2019 - Present"
     location: Opgroeien / Kind & Gezin
     stack:

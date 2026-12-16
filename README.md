@@ -28,12 +28,14 @@ Node 22.12 or newer and pnpm 12 (see `packageManager` in `package.json`).
 
 ### Environment
 
-Both variables are optional and only matter at build time.
+All variables are optional and only matter at build time.
 
 | Variable | Purpose |
 | --- | --- |
 | `GITHUB_TOKEN` | Read-only token for the live GitHub fetch behind `/open-source`. Without it the page renders the committed snapshot in `src/data/github-contributions.json` and shows its date. |
 | `PUBLIC_RADIO_URL` | Origin of the radio stream proxy the FFT demo listens to. Defaults to `https://radio.vernaillen.dev/api/radio`. |
+| `PUBLIC_SENTRY_DSN` | Sentry DSN for browser error reporting. Without it nothing is sent. |
+| `SENTRY_AUTH_TOKEN` | Uploads source maps to Sentry during `pnpm build`. Without it the upload is skipped. |
 
 ## Content
 

@@ -133,6 +133,7 @@ const careerSchema = z
       z.object({
         category: z.string(),
         title: z.string(),
+        description: z.string().optional(),
         date: z.coerce.string(),
         location: z.string(),
         stack: z.array(z.string()),

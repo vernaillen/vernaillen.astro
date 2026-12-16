@@ -72,7 +72,7 @@ const cardImages = await Promise.all(
           class:list={['flex flex-col gap-4 sm:gap-8 sm:items-center', index % 2 === 1 ? 'sm:flex-row-reverse' : 'sm:flex-row']}
         >
           <a
-            href={project.data.website}
+            href={project.data.website || cardImages[index]?.src}
             target={project.data.website ? '_blank' : undefined}
             rel={project.data.website ? 'noopener noreferrer' : undefined}
             tabindex="-1"
