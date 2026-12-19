@@ -2,7 +2,7 @@
 title: About Me
 description: Developer, open source maker, sound healer. Building things that bridge worlds.
 image:
-  src: /images/woutervernaillen.jpg
+  src: /images/woutervernaillen-about.jpg
   alt: Wouter Vernaillen
 ---
 

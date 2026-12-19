@@ -1,13 +1,10 @@
 export const site = {
   url: 'https://vernaillen.dev',
   name: 'Wouter Vernaillen',
-  jobTitle: 'Freelance Full Stack Developer',
-  description: 'Freelance Full Stack Developer, specializing in Java, Spring, Nuxt & DevOps.',
-  email: 'wouter@vernaillen.com',
-  meetingLink: 'https://calendly.com/vernaillen/15min',
+  jobTitle: 'Enterprise Full-Stack Java Developer',
+  description: 'Freelance Enterprise Full-Stack Java Developer, specializing in Java, Spring, Nuxt & DevOps.',
   // Availability pill in the home hero. `null` hides it; a label such as
-  // 'Available for new projects from Q1 2027' renders it as a link to the
-  // meeting page.
+  // 'Available for new projects from Q1 2027' renders it as a link to LinkedIn.
   availability: null as string | null,
 }
 

@@ -3,7 +3,7 @@ import { site, buildDate } from '../lib/site'
 
 const description = `${site.description}
 
-vernaillen.dev is the personal site of Wouter Vernaillen — a Belgian freelance Full Stack Developer with 25+ years of experience. The site covers his professional work (Java/Spring backends, Nuxt/Vue frontends), open source projects (notably WPNuxt), and writing about modern web development, AI-assisted coding, and the tools he uses. Built with Astro and Tailwind CSS.`
+vernaillen.dev is the personal site of Wouter Vernaillen — a Belgian freelance Enterprise Full-Stack Java Developer with 25+ years of experience. The site covers his professional work (Java/Spring backends, Nuxt/Vue frontends), open source projects (notably WPNuxt), and writing about modern web development, AI-assisted coding, and the tools he uses. Built with Astro and Tailwind CSS.`
 
 const sections = [
   {
