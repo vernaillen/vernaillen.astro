@@ -13,6 +13,7 @@ interface Props {
 
 const { data } = Astro.props
 const avatar = await localImage('/images/woutervernaillen.jpg')
+const linkedIn = socialLinks.find((link) => link.label === 'LinkedIn')
 ---
 
 <section class="hero-glow dot-pattern relative overflow-hidden py-20 sm:py-28 text-center">
@@ -22,15 +23,17 @@ const avatar = await localImage('/images/woutervernaillen.jpg')
       <Image
         src={avatar}
         alt="Wouter Vernaillen"
-        width={72}
-        height={72}
-        class="fade-in size-18 rounded-full ring-2 ring-(--color-border) ring-offset-4 ring-offset-(--color-bg) object-cover"
+        width={112}
+        height={112}
+        densities={[1, 2]}
+        loading="eager"
+        class="fade-in size-28 rounded-full ring-2 ring-(--color-border) ring-offset-4 ring-offset-(--color-bg) object-cover"
       />
     )}
 
     {site.availability && (
       <a
-        href={site.meetingLink}
+        href={linkedIn?.href}
         target="_blank"
         rel="noopener noreferrer"
         class="fade-in inline-flex items-center gap-2 rounded-full border border-(--color-border) px-3 py-1 font-mono text-xs text-(--color-text-muted) transition-colors hover:border-(--color-vernaillen-400) hover:text-(--color-text)"

@@ -85,6 +85,14 @@ events:
       - REST
       - jQuery
       - Ajax
+  - category: Freelance
+    title: Websites for small clients
+    description: A dozen WordPress sites for small businesses and, before WordPress existed, a custom PHP CMS for a DJ booking agency in Ghent
+    date: Early 2000s - Present
+    location: Various small clients
+    stack:
+      - WordPress
+      - PHP
   - category: Employed
     title: Portal Architect / Project Leader Intranet
     date: 2010 - 2013
@@ -100,7 +108,8 @@ events:
       - jQuery
       - Maven
   - category: Employed
-    title: "WebSphere Portal & J2EE Developer/Consultant — clients: UZ Gent, VDAB, European Commission, Eandis"
+    title: WebSphere Portal & J2EE Developer/Consultant
+    description: Mostly at UZ Gent, with shorter assignments for VDAB, the European Commission and Eandis
     date: 2006 - 2010
     location: IBM
     stack:

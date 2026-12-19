@@ -94,9 +94,7 @@ const indexSchema = z
           date: z.coerce.string(),
           company: z.object({
             name: z.string(),
-            logo: z.string(),
             url: z.string(),
-            color: z.string(),
           }),
         }),
       ),

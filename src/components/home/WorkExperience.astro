@@ -1,6 +1,4 @@
 ---
-import { Icon } from 'astro-icon/components'
-import { resolveIcon } from '../../lib/icons'
 import type { IndexPage } from '../../content.config'
 
 interface Props {
@@ -20,10 +18,7 @@ const { data } = Astro.props
         <div class="hidden sm:block flex-1 border-t border-(--color-border)" />
         <a href={item.company.url} target="_blank" rel="noopener noreferrer" class="flex flex-wrap items-baseline gap-x-1 text-sm hover:text-(--color-text) transition-colors">
           <span>{item.position}</span>
-          <span class="text-(--color-text-highlighted) font-medium inline-flex items-center gap-1">
-            {item.company.name}
-            <Icon name={resolveIcon(item.company.logo)} style={{ color: item.company.color }} class="size-3.5 shrink-0" />
-          </span>
+          <span class="text-(--color-text-highlighted) font-medium">{item.company.name}</span>
         </a>
       </div>
     ))}

@@ -1,7 +1,7 @@
 seo:
   title: "Wouter Vernaillen - Enterprise Full-Stack Java Developer"
-  description: "Freelance Developer specializing in Java/Spring backends and Nuxt/Vue frontends. 25+ years of experience building web solutions. Open source contributor and creator of WPNuxt."
-title: "Hi, I'm Wouter Vernaillen"
+  description: "Freelance Enterprise Full-Stack Java Developer specializing in Java/Spring backends and Nuxt/Vue frontends. 25+ years of experience building web solutions. Open source contributor and creator of WPNuxt."
+title: "Wouter Vernaillen"
 title2: "Enterprise Full-Stack Java Developer"
 description: "Spring Boot, Vue/Nuxt & Angular, DevOps, Secure delivery, AI-enabled development."
 hero:
@@ -14,6 +14,7 @@ hero:
       to: /career
       icon: i-lucide-briefcase
       size: lg
+      variant: outline
     - label: Blog
       to: /blog
       icon: i-lucide-book
@@ -22,22 +23,19 @@ hero:
 stats:
   - value: "25+"
     label: "Years Experience"
-  - value: "50+"
+  - value: "40+"
     label: "Projects Delivered"
-  - value: "64"
-    label: "GitHub Stars"
+  - value: "20+"
+    label: "Years of Government & Enterprise Portals"
   - value: "2013"
     label: "Freelancing Since"
 about:
   title: "About Me"
   description: |
-    I build robust web solutions from backend to frontend — bridging enterprise Java with modern JavaScript, and now embracing agentic workflows.<br>Loving every bit of it!
-    <br><br>
-    As a full stack developer with 25+ years of experience, I've gone from the first static HTML sites to cutting-edge web portals with seamless backend integrations.
-    I combine deep Java/Spring expertise with a passion for modern frontend development using Nuxt and Vue. Creator of WPNuxt, an open source module for headless WordPress with Nuxt.
-    <br><br>
-    I'm also a sound healing practitioner, an ecstatic dance DJ, and a trance dance facilitator. I run [Harmonics.be](https://harmonics.be) — organizing events around sound, music, and movement.
-    <br><br>
+    I build robust web solutions from backend to frontend, bridging enterprise Java with modern JavaScript, and now embracing agentic workflows.
+
+    As a full stack developer with 25+ years of experience, I've gone from the first static HTML sites to cutting-edge web portals with seamless backend integrations. I combine deep Java/Spring expertise with a passion for modern frontend development using Nuxt and Vue. Creator of WPNuxt, an open source module for headless WordPress with Nuxt.
+
     I'm based in Belgium (Europe/Brussels timezone) and work primarily remotely, for Belgian and international clients alike.
 experience:
   title: Work Experience
@@ -46,72 +44,52 @@ experience:
       date: "2023 - Present"
       company:
         name: WPNuxt
-        logo: "i-simple-icons-nuxtdotjs"
         url: "https://wpnuxt.com"
-        color: "#00DC82"
     - position: "Full Stack Developer at"
       date: "2019 - Present"
       company:
         name: Opgroeien / Kind & Gezin
-        logo: "i-lucide-landmark"
         url: "https://www.opgroeien.be"
-        color: "#A50050"
     - position: "Full Stack Developer at"
       date: "2018 - 2019"
       company:
         name: IDEWE
-        logo: "i-lucide-shield-check"
         url: "https://www.idewe.be"
-        color: "#10B981"
     - position: "Full Stack Developer at"
       date: "2014 - 2017"
       company:
         name: Kind & Gezin
-        logo: "i-lucide-landmark"
         url: "https://www.kindengezin.be"
-        color: "#cbe0e9"
     - position: "Lead Developer at"
       date: "2013 - 2014"
       company:
         name: Colruyt
-        logo: "i-lucide-baby"
         url: "https://www.colruytgroup.com"
-        color: "#EF7D00"
     - position: "Portal Architect at"
       date: "2010 - 2013"
       company:
         name: Van Marcke
-        logo: "i-lucide-wrench"
         url: "https://www.vanmarcke.com"
-        color: "#0072BC"
     - position: "WebSphere Portal Consultant at"
       date: "2006 - 2010"
       company:
         name: IBM
-        logo: "i-simple-icons-ibm"
         url: "https://www.ibm.com"
-        color: "#0F62FE"
     - position: "Java Software Engineer at"
       date: "2003 - 2006"
       company:
         name: UPM-Kymmene
-        logo: "i-lucide-trees"
         url: "https://www.upm.com"
-        color: "#5A8F3C"
     - position: "Lotus Notes Developer at"
       date: "2000 - 2003"
       company:
         name: Atos Origin
-        logo: "i-lucide-building-2"
         url: "https://atos.net"
-        color: "#0066A1"
     - position: "Lotus Notes Developer at"
       date: "1999 - 2000"
       company:
         name: Alcatel e-Com
-        logo: "i-lucide-phone"
         url: "https://en.wikipedia.org/wiki/Alcatel"
-        color: "#3A4A9F"
 testimonials:
   - quote: "Wouter's expertise in IBM Websphere portal helped us in reaching key projects. His ability to think user-led allows to work rapidly and meet expectations."
     author:
@@ -170,13 +148,13 @@ faq:
       questions:
         - label: Are you available for freelance work?
           content: |
-            Yes, I've been freelancing since 2013. I'm available for both long-term engagements and shorter project-based work. Feel free to schedule a call via Calendly to discuss your project.
+            I've been freelancing since 2013. I'm on a long-term engagement until at least mid-2027, so I'm not taking on new work at the moment.
         - label: Where are you based?
           content: |
             I'm based in Belgium (Europe/Brussels timezone). I work primarily remotely, for Belgian and international clients alike — for clients in Belgium I'm available on-site up to one day a week.
         - label: How can I get in touch?
           content: |
-            The easiest way is to schedule a 15-minute call on [Calendly](https://calendly.com/vernaillen/15min). You can also reach me on [LinkedIn](https://www.linkedin.com/in/woutervernaillen/) or [GitHub](https://github.com/vernaillen/).
+            The best way to reach me is on [LinkedIn](https://www.linkedin.com/in/woutervernaillen/).
     - title: About Me
       questions:
         - label: What do you enjoy most about your work?
@@ -184,4 +162,4 @@ faq:
             I love bridging the gap between robust backend systems and beautiful, fast frontends. There's something satisfying about making a complex enterprise system feel effortless to use. Building open source tools like WPNuxt and seeing others use them is also incredibly rewarding.
         - label: What are your interests outside of coding?
           content: |
-            Sound, music and dance are a big part of my life. I'm a sound healing practitioner, ecstatic dance DJ, and trance dance facilitator — you can find more about that on [Harmonics.be](https://harmonics.be). I'm also an avid traveler, always curious about other cultures.
+            Sound, music and dance are a big part of my life, and I'm an avid traveler, always curious about other cultures. There's more about that side on the [about page](/about).
