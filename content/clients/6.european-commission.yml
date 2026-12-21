@@ -1,0 +1,15 @@
+order: 6
+client: European Commission
+project: EURES virtual job fair
+sector: Government
+period: "2010"
+role: Developer (via IBM)
+summary: An online job fair for EURES, the European job mobility network, where employers and jobseekers from different countries can meet without travelling. It was designed as part of the EURES portal, built on Liferay.
+highlights:
+  - Worked on the user interface, from the job editor to selection and action icons
+  - Made interactive design proposals for the fair's homepage with jQuery
+stack:
+  - Liferay
+  - JSF
+  - Alfresco
+  - jQuery

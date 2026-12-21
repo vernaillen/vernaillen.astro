@@ -1,0 +1,17 @@
+order: 7
+featured: true
+client: VDAB
+project: Proofs of concept for "Mijn Loopbaan"
+sector: Government
+period: "2009"
+role: Technical advisor (via IBM)
+summary: Technical advice for "Mijn Loopbaan" (My Career), the portal where the Flemish public employment service lets people manage their career online. A team in India developed it, so technical choices had to be clear and well founded.
+highlights:
+  - Built a proof of concept for REST services in Java, comparing Jersey, RESTEasy and CXF
+  - Compared the options for image scaling, with a working example and a how-to for the developers
+  - Reviewed use cases and architecture
+stack:
+  - WebSphere Portal
+  - IBM Web Content Management
+  - REST
+  - LDAP

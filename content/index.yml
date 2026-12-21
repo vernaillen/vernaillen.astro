@@ -60,8 +60,8 @@ experience:
       company:
         name: Kind & Gezin
         url: "https://www.kindengezin.be"
-    - position: "Lead Developer at"
-      date: "2013 - 2014"
+    - position: "Freelance Consultant at"
+      date: "2013"
       company:
         name: Colruyt
         url: "https://www.colruytgroup.com"
@@ -92,6 +92,8 @@ experience:
         url: "https://en.wikipedia.org/wiki/Alcatel"
 testimonials:
   - quote: "Wouter's expertise in IBM Websphere portal helped us in reaching key projects. His ability to think user-led allows to work rapidly and meet expectations."
+    client: Van Marcke
+    period: 2010 – 2013
     author:
       name: "Björn Minne"
       description: "Online Sales & Marketing Manager B2B at Van Marcke"
@@ -99,6 +101,8 @@ testimonials:
         src: /images/testimonials/bjorn-minne.jpeg
         alt: Björn Minne
   - quote: "Extremely skilled developer that delivers high output and excellent quality."
+    client: UPM-Kymmene
+    period: 2003 – 2006
     author:
       name: "Davy Vanherbergen"
       description: "IT Team Lead at UPM-Kymmene"
@@ -106,6 +110,8 @@ testimonials:
         src: /images/testimonials/davy-vanherbergen.jpeg
         alt: Davy Vanherbergen
   - quote: "Wouter is a dedicated professional with who I had the pleasure to work with on two strategic projects at Van Marcke. He was the go to IT professional and project leader. I would recommend him without hesitation."
+    client: Van Marcke
+    period: 2010 – 2013
     author:
       name: "Philip Borremans"
       description: "Chief Social Media Officer & CSR Coordinator"
@@ -113,6 +119,8 @@ testimonials:
         src: /images/testimonials/philip-borremans.jpeg
         alt: Philip Borremans
   - quote: "Wouter's passion for technology and dedication to success have made and continue to make it a pleasure to work with him. The combination of a broad interest with deep knowledge & experience make for a great developer cocktail."
+    client: UZ Gent
+    period: 2007 – 2010
     author:
       name: "Jonathan Bosmans"
       description: "Senior Consultant at IBM"
@@ -120,6 +128,8 @@ testimonials:
         src: /images/testimonials/jonathan-bosmans.jpeg
         alt: Jonathan Bosmans
   - quote: "I had the pleasure of working with Wouter on the IDEWE customer portal project. His calm, pleasant way of consulting is a real asset amid the rush of deadlines and unexpected issues. He has a sharp analytical mind and explains problems and solutions in plain language to the whole team, including the non-software people. He delivers exactly what is asked and thinks independently about alternatives to earlier decisions. I'm already looking forward to our next collaboration."
+    client: IDEWE
+    period: 2018 – 2019
     author:
       name: "Kurt Eeckhout"
       description: "Key Account Manager at Group Idewe"

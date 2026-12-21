@@ -21,9 +21,13 @@ const deployedAtLabel = formatDeployedAt(buildDate)
           target="_blank"
           rel="noopener noreferrer"
           aria-label={link.label}
-          class="inline-flex size-9 items-center justify-center rounded-full text-(--color-text-muted) hover:bg-(--color-bg-muted) hover:text-(--color-text) transition-colors"
+          class:list={[
+            'inline-flex h-9 items-center justify-center gap-2 rounded-full text-(--color-text-muted) hover:bg-(--color-bg-muted) hover:text-(--color-text) transition-colors',
+            link.label === 'LinkedIn' ? 'px-3 font-mono text-xs' : 'w-9',
+          ]}
         >
           <Icon name={resolveIcon(link.icon)} class="size-4" />
+          {link.label === 'LinkedIn' && 'LinkedIn'}
         </a>
       ))}
       <a

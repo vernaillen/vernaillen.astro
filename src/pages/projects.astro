@@ -5,6 +5,8 @@ import { Icon } from 'astro-icon/components'
 import Base from '../layouts/Base.astro'
 import Button from '../components/Button.astro'
 import Reveal from '../components/Reveal.astro'
+import ClientWork from '../components/ClientWork.astro'
+import SectionHeading from '../components/SectionHeading.astro'
 import { localImage } from '../lib/images'
 import { fftControlsHtml } from '../lib/fft-demo'
 import type { LinksPage } from '../content.config'
@@ -36,7 +38,15 @@ const cardImages = await Promise.all(
       ))}
     </div>
 
-    <div class="flex flex-col gap-16 pt-16">
+    <div class="flex flex-col gap-8 pt-16">
+      <SectionHeading title="Client Work" description="Portals and integrations for government and large organisations." />
+      <ClientWork />
+    </div>
+
+    <div class="pt-20">
+      <SectionHeading title="Side Projects & Open Source" description="Tools and experiments I build in my own time." />
+    </div>
+    <div class="flex flex-col gap-16 pt-10">
       {projects.map((project, index) => project.data.demo === 'fft' ? (
         <Reveal>
           <div id={project.id} class="grid grid-cols-1 gap-4 lg:grid-cols-3 lg:gap-8 lg:items-center" data-fft-demo>
@@ -51,7 +61,7 @@ const cardImages = await Promise.all(
             </div>
             <div class="flex flex-col gap-2">
               <span class="font-mono text-xs text-(--color-text-muted)">{project.data.date.getUTCFullYear()}</span>
-              <h2 class="text-lg font-semibold">{project.data.title}</h2>
+              <h3 class="text-lg font-semibold">{project.data.title}</h3>
               <p class="text-sm text-(--color-text-muted)">{project.data.description}</p>
               <div class="flex flex-wrap gap-2 pt-2">
                 {project.data.code && (
@@ -101,7 +111,7 @@ const cardImages = await Promise.all(
           </a>
           <div class="flex flex-col gap-2">
             <span class="font-mono text-xs text-(--color-text-muted)">{project.data.date.getUTCFullYear()}</span>
-            <h2 class="text-lg font-semibold">{project.data.title}</h2>
+            <h3 class="text-lg font-semibold">{project.data.title}</h3>
             <p class="text-sm text-(--color-text-muted)">{project.data.description}</p>
             <div class="flex flex-wrap gap-2 pt-2">
               {project.data.code && (

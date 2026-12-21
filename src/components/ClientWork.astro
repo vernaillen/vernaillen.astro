@@ -1,0 +1,78 @@
+---
+import { getCollection, getEntry } from 'astro:content'
+import Reveal from './Reveal.astro'
+import type { IndexPage } from '../content.config'
+
+interface Props {
+  // Home page: short linked cards. Projects page: the full case studies,
+  // each with the testimonials that belong to that client.
+  compact?: boolean
+}
+const { compact = false } = Astro.props
+
+const clients = (await getCollection('clients')).sort((a, b) => a.data.order - b.data.order)
+const home = (await getEntry('pages', 'index'))!.data as IndexPage
+
+// A client with several projects shows its testimonials once, under the first.
+const isFirstOfClient = (index: number) =>
+  clients.findIndex(({ data }) => data.client === clients[index].data.client) === index
+---
+
+{compact ? (
+  <div class="grid gap-4 sm:grid-cols-2">
+    {clients.filter(({ data }) => data.featured).map(({ id, data }) => (
+      <Reveal class="h-full">
+        <a href={`/projects#${id}`} data-astro-prefetch class="card-glow flex h-full flex-col gap-2 rounded-lg border border-(--color-border) p-5">
+          <p class="flex flex-wrap items-center gap-x-2 gap-y-1 font-mono text-xs text-(--color-text-muted)">
+            <span>{data.sector} <span class="text-vernaillen-500/60">//</span> {data.period}</span>
+            {data.current && <span class="rounded-full border border-vernaillen-500/40 px-2 py-0.5 text-[10px]/3 text-(--color-accent)">Current</span>}
+          </p>
+          <h3 class="text-lg">{data.client}</h3>
+          {data.project && <p class="text-sm font-medium text-(--color-text-highlighted)">{data.project}</p>}
+          <p class="text-sm font-medium text-(--color-text)">{data.role}</p>
+          <p class="text-sm text-(--color-text-muted)">{data.summary}</p>
+          <span class="mt-auto pt-2 text-sm text-(--color-accent)">Read case study &rarr;</span>
+        </a>
+      </Reveal>
+    ))}
+  </div>
+) : (
+  <div class="flex flex-col gap-6">
+    {clients.map(({ id, data }, index) => (
+      <Reveal>
+        <article id={id} class="grid scroll-mt-24 gap-4 rounded-lg border border-(--color-border) p-6 lg:grid-cols-3 lg:gap-8">
+          <div class="flex flex-col gap-2">
+            <p class="flex flex-wrap items-center gap-x-2 gap-y-1 font-mono text-xs text-(--color-text-muted)">
+            <span>{data.sector} <span class="text-vernaillen-500/60">//</span> {data.period}</span>
+            {data.current && <span class="rounded-full border border-vernaillen-500/40 px-2 py-0.5 text-[10px]/3 text-(--color-accent)">Current</span>}
+          </p>
+            <h3 class="text-xl">{data.client}</h3>
+            {data.project && <p class="text-sm font-medium text-(--color-text-highlighted)">{data.project}</p>}
+            <p class="text-sm font-medium text-(--color-text)">{data.role}</p>
+          </div>
+          <div class="flex flex-col gap-4 lg:col-span-2">
+            <p class="text-(--color-text)">{data.summary}</p>
+            <ul class="flex list-disc flex-col gap-1.5 pl-5 text-sm text-(--color-text-muted) marker:text-vernaillen-500">
+              {data.highlights.map((highlight) => <li>{highlight}</li>)}
+            </ul>
+            {data.stack.length > 0 && (
+              <div class="flex flex-wrap gap-1.5">
+                {data.stack.map((tech) => (
+                  <span class:list={['inline-flex items-center rounded-lg px-1.5 py-1 text-[10px]/3 font-medium', data.current ? 'bg-vernaillen-500/10 text-(--color-accent)' : 'bg-(--color-bg-muted) text-(--color-text-muted)']}>{tech}</span>
+                ))}
+              </div>
+            )}
+            {isFirstOfClient(index) && home.testimonials.filter((testimonial) => testimonial.client === data.client).map((testimonial) => (
+              <figure class="border-l-2 border-vernaillen-500/40 pl-4">
+                <blockquote class="text-sm italic text-(--color-text-muted)">{testimonial.quote}</blockquote>
+                <figcaption class="pt-2 text-xs text-(--color-text-muted)">
+                  <span class="font-medium text-(--color-text)">{testimonial.author.name}</span>, {testimonial.author.description}
+                </figcaption>
+              </figure>
+            ))}
+          </div>
+        </article>
+      </Reveal>
+    ))}
+  </div>
+)}

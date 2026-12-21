@@ -30,6 +30,7 @@ const testimonials = await Promise.all(
           <div class="text-sm">
             <p class="text-(--color-text) font-medium">{testimonial.author.name}</p>
             <p class="text-(--color-text-muted) text-xs">{testimonial.author.description}</p>
+            <p class="pt-0.5 font-mono text-[11px] text-(--color-text-dimmed)">{testimonial.client} <span class="text-vernaillen-500/60">//</span> {testimonial.period}</p>
           </div>
         </figcaption>
       </figure>

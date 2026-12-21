@@ -65,6 +65,28 @@ const projects = defineCollection({
   }),
 })
 
+// Client case studies, shown in `order` on /projects; the home page shows the `featured` ones.
+const clients = defineCollection({
+  loader: glob({
+    pattern: '*.yml',
+    base: './content/clients',
+    generateId: ({ entry }) => entry.replace(/^\d+\./, '').replace(/\.yml$/, ''),
+  }),
+  schema: z.object({
+    order: z.number(),
+    current: z.boolean().default(false),
+    featured: z.boolean().default(false),
+    client: z.string(),
+    project: z.string().optional(),
+    sector: z.string(),
+    period: z.string(),
+    role: z.string(),
+    summary: z.string(),
+    highlights: z.array(z.string()),
+    stack: z.array(z.string()).default([]),
+  }),
+})
+
 // `content/*.{yml,md}` mixes several unrelated page shapes into one directory
 // (mirroring the source site's per-page Nuxt Content files). Each member
 // schema is `.strict()` so the union only matches the one page it belongs to
@@ -102,6 +124,8 @@ const indexSchema = z
     testimonials: z.array(
       z.object({
         quote: z.string(),
+        client: z.string(),
+        period: z.string(),
         author: z.object({
           name: z.string(),
           description: z.string(),
@@ -182,7 +206,7 @@ const pages = defineCollection({
   schema: z.union([aboutSchema, indexSchema, careerSchema, toolboxSchema, linksPageSchema, blogMetaSchema]),
 })
 
-export const collections = { blog, projects, pages }
+export const collections = { blog, projects, clients, pages }
 
 export type IndexPage = z.infer<typeof indexSchema>
 export type CareerPage = z.infer<typeof careerSchema>

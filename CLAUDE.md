@@ -20,7 +20,7 @@ pnpm typecheck
 - `src/lib/` — build-time helpers: `site.ts` (site constants, `availability` pill label), `markdown.ts` (remark plugins), `images.ts` (`/images/...` → `src/assets/images` resolver), `github.ts` (open-source page data), `shiki-code-frame.ts`
 - `src/scripts/` — browser modules, one concern each (theme, menu, search, lightbox, reveal, hero spotlight, FFT demo)
 - `src/styles/global.css` — Tailwind `@theme` tokens, component classes, view transitions, keyframes
-- `content/` — blog posts, projects and page data (content collections, schemas in `src/content.config.ts`)
+- `content/` — blog posts, projects, client case studies (`clients/`) and page data (content collections, schemas in `src/content.config.ts`)
 - `src/assets/images/` — every raster, processed by `astro:assets`; `public/images/` only holds video
 - `src/data/github-contributions.json` — snapshot used when there is no `GITHUB_TOKEN` at build time
 

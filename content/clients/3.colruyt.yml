@@ -1,0 +1,19 @@
+order: 3
+client: Colruyt Group
+project: Dreambaby online community
+sector: Retail
+period: "2013"
+role: Freelance consultant, technical design and development (via TCS)
+summary: An online community for parents and parents-to-be, for Dreambaby, the baby-store business of Colruyt Group. Articles came from a content management system and conversations from IBM Connections, and members were not supposed to notice the difference.
+highlights:
+  - Wrote the technical design for the notifications, reviewed and approved by Colruyt and IBM, and built the module
+  - Built a Java service that collects a member's activity from Connections and adds the matching article to each item, with caching for the slow lookups
+  - Built a custom search feed that separates Dutch from French conversations
+stack:
+  - Java EE
+  - REST
+  - WebSphere Portal
+  - IBM Web Content Manager
+  - IBM Connections
+  - Oracle DB
+  - jQuery

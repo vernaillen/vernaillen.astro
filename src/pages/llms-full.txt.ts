@@ -66,6 +66,16 @@ export const GET: APIRoute = async () => {
     contents.push(`# Career\n\nSource: ${site.url}/career\n\n${description}${lines.join('\n')}`)
   }
 
+  const clients = (await getCollection('clients')).sort((a, b) => a.data.order - b.data.order)
+  if (clients.length) {
+    const blocks = clients.map(({ data }) => {
+      const highlights = data.highlights.map((highlight) => `- ${highlight}`).join('\n')
+      const stack = data.stack.length ? `\n\nStack: ${data.stack.join(', ')}` : ''
+      return `## ${data.project ? `${data.client}: ${data.project}` : data.client} (${data.period})\n\n${data.role}, ${data.sector.toLowerCase()}. ${data.summary}\n\n${highlights}${stack}`
+    })
+    contents.push(`# Client Work\n\nSource: ${site.url}/projects\n\n${blocks.join('\n\n')}`)
+  }
+
   const projects = await getCollection('projects')
   if (projects.length) {
     const sorted = [...projects].sort((a, b) => b.data.date.valueOf() - a.data.date.valueOf())

@@ -1,0 +1,21 @@
+order: 2
+featured: true
+client: IDEWE
+project: Customer portal and public website
+sector: Non-profit
+period: 2018 – 2019
+role: Senior Full Stack Java Developer (via Cronos)
+summary: Work on the customer portal and the new public website of IDEWE, a Belgian service for prevention and protection at work.
+highlights:
+  - Developer of a customer portal module in which schools plan and follow up their prevention actions and inspections, with a Spring and Hibernate backend and an AngularJS interface inside Liferay
+  - Co-built the Spring Batch migration that brought over the data of 600+ schools and moved 17,000+ documents to Alfresco
+  - Worked on site search and related articles for the public website, with Elasticsearch and Angular on Liferay DXP
+stack:
+  - Spring
+  - Spring Batch
+  - Hibernate
+  - AngularJS
+  - Liferay DXP
+  - Elasticsearch
+  - Alfresco
+  - PostgreSQL

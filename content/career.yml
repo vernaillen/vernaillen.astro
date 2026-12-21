@@ -32,7 +32,7 @@ events:
         variant: soft
   - category: Freelance
     title: Full Stack Java Lead Developer/AI Engineer
-    description: Governmental citizen portal & Integrations, AI harness & skills
+    description: Governmental citizen portal & integrations, CI/CD pipelines & Helm charts, AI harness & skills
     date: "2019 - Present"
     location: Opgroeien / Kind & Gezin
     stack:
@@ -44,7 +44,14 @@ events:
       - Kubernetes
       - Helm
       - Jenkins
+      - CI/CD
       - Liferay
+    links:
+      - label: "Case study"
+        size: sm
+        to: /projects#opgroeien
+        icon: i-material-symbols-arrow-right-alt
+        variant: soft
   - category: Freelance
     title: Senior Full Stack Java Developer — Customer Portal
     date: 2018 - 2019
@@ -58,6 +65,12 @@ events:
       - PostgreSQL
       - Maven
       - Jenkins
+    links:
+      - label: "Case study"
+        size: sm
+        to: /projects#idewe
+        icon: i-material-symbols-arrow-right-alt
+        variant: soft
   - category: Freelance
     title: Senior Full Stack Java Developer — Governmental citizen portal
     date: 2014 - 2017
@@ -72,8 +85,14 @@ events:
       - Hibernate
       - JBoss
       - Oracle DB
+    links:
+      - label: "Case study"
+        size: sm
+        to: /projects#opgroeien
+        icon: i-material-symbols-arrow-right-alt
+        variant: soft
   - category: Freelance
-    title: Lead Developer — Dreambaby community portal
+    title: Freelance Consultant — Dreambaby community portal
     date: 2013
     location: Colruyt (via TCS)
     stack:
@@ -85,6 +104,12 @@ events:
       - REST
       - jQuery
       - Ajax
+    links:
+      - label: "Case study"
+        size: sm
+        to: /projects#colruyt
+        icon: i-material-symbols-arrow-right-alt
+        variant: soft
   - category: Freelance
     title: Websites for small clients
     description: A dozen WordPress sites for small businesses and, before WordPress existed, a custom PHP CMS for a DJ booking agency in Ghent
@@ -107,9 +132,15 @@ events:
       - DB2
       - jQuery
       - Maven
+    links:
+      - label: "Case study"
+        size: sm
+        to: /projects#van-marcke
+        icon: i-material-symbols-arrow-right-alt
+        variant: soft
   - category: Employed
     title: WebSphere Portal & J2EE Developer/Consultant
-    description: Mostly at UZ Gent, with shorter assignments for VDAB, the European Commission and Eandis
+    description: Joined IBM when UPM-Kymmene outsourced its development there. Then mostly at UZ Gent, with shorter assignments for VDAB, the European Commission and Eandis
     date: 2006 - 2010
     location: IBM
     stack:
@@ -123,6 +154,22 @@ events:
       - OmniFind
       - Oracle DB
       - Dojo
+    links:
+      - label: "Case study: UZ Gent"
+        size: sm
+        to: /projects#uz-gent
+        icon: i-material-symbols-arrow-right-alt
+        variant: soft
+      - label: "Case study: VDAB"
+        size: sm
+        to: /projects#vdab
+        icon: i-material-symbols-arrow-right-alt
+        variant: soft
+      - label: "Case study: Eandis"
+        size: sm
+        to: /projects#eandis
+        icon: i-material-symbols-arrow-right-alt
+        variant: soft
   - category: Employed
     title: Java Software Engineer & Lead Developer
     date: 2003 - 2006
@@ -136,6 +183,12 @@ events:
       - Oracle DB
       - SAP
       - jUnit
+    links:
+      - label: "Case study"
+        size: sm
+        to: /projects#upm-kymmene
+        icon: i-material-symbols-arrow-right-alt
+        variant: soft
   - category: Employed
     title: Lotus Notes Developer
     date: 2000 - 2001

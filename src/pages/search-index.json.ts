@@ -55,7 +55,17 @@ export const GET: APIRoute = async () => {
       body: project.data.tags.join(' '),
     }))
 
-  return new Response(JSON.stringify([...pages, ...posts, ...projects]), {
+  const clients = (await getCollection('clients'))
+    .sort((a, b) => a.data.order - b.data.order)
+    .map<SearchEntry>((client) => ({
+      type: 'project',
+      title: client.data.project ? `${client.data.client}: ${client.data.project}` : client.data.client,
+      description: client.data.summary,
+      href: `/projects#${client.id}`,
+      body: [client.data.role, client.data.sector, ...client.data.highlights, ...client.data.stack].join(' '),
+    }))
+
+  return new Response(JSON.stringify([...pages, ...posts, ...clients, ...projects]), {
     headers: { 'Content-Type': 'application/json; charset=utf-8' },
   })
 }
