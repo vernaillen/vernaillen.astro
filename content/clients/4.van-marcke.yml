@@ -1,0 +1,16 @@
+order: 4
+client: Van Marcke
+sector: Wholesale
+period: 2010 – 2013
+role: Portal Architect / Project Leader Intranet
+summary: Two portals for Van Marcke, a Belgian wholesaler of sanitary and heating equipment. An intranet portal for staff, and a B2B portal for customers.
+highlights:
+  - Architect and project leader of the intranet portal, built on WebSphere Portal
+  - Worked with online sales and marketing on the B2B portal, built on WebSphere Portal and WebSphere Commerce
+stack:
+  - WebSphere Portal
+  - WebSphere Commerce
+  - Spring Portlet MVC
+  - Hibernate
+  - OmniFind
+  - DB2

@@ -1,0 +1,16 @@
+order: 8
+client: Eandis
+project: WebEDI for the energy market
+sector: Public utility
+period: "2008"
+role: Developer, responsible for the WebEDI application (via IBM)
+summary: WebEDI is a web application for creating and tracing the standardized messages that companies in the Belgian energy market exchange. Eandis, the Flemish grid operator that is now part of Fluvius, had planned a number of change requests for it.
+highlights:
+  - Rebuilt the application completely instead of adding the changes to the existing one, in the time set aside for the change requests
+  - Wrote the code conventions for the project
+  - Delivered on time, within scope and within budget
+stack:
+  - Java
+  - WebSphere Message Broker
+  - WebSphere MQ
+  - EDI

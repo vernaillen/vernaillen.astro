@@ -1,0 +1,20 @@
+order: 5
+featured: true
+client: UZ Gent
+project: Public website and intranet
+sector: Public healthcare
+period: 2007 – 2010
+role: Content management specialist, later lead developer and technical lead (via IBM)
+summary: A new public website for Ghent University Hospital, followed by an intranet for its staff on the same platform. Both run on WebSphere Portal with Web Content Management, and the hospital's own team had to be able to maintain them.
+highlights:
+  - Wrote the functional analysis for the website and designed its content architecture and security model
+  - Designed and built a custom search seed, so the search engine indexes only the actual content of each page and not its header and navigation
+  - Returned as lead developer in 2008, coaching the junior developers and taking on application architecture and quality assurance
+  - Technical lead for the intranet, writing the portal and content management parts of the architecture and integrating the portal with the other products, including Quickr for documents and OmniFind for search
+  - Gave classroom training to the hospital's developers
+stack:
+  - WebSphere Portal
+  - IBM Web Content Management
+  - Lotus Quickr
+  - OmniFind
+  - LDAP

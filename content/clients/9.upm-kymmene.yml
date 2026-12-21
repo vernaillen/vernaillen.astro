@@ -1,0 +1,18 @@
+order: 9
+client: UPM-Kymmene
+project: Customer Online and the e-business applications
+sector: Manufacturing
+period: 2003 – 2007
+role: Java Software Engineer, later Lead Developer (at IBM from late 2006)
+summary: Customer Online gave the customers of paper manufacturer UPM-Kymmene access to reports. I worked on UPM's e-business applications as an employee, moved to IBM in late 2006 when UPM outsourced its development there, and led the new Customer Online release.
+highlights:
+  - Designed and built a configurable data table for the team's application framework, driven by XML configuration and rendered with XSLT, including to spreadsheets
+  - Coached two junior developers and set up a documentation database for the team
+  - Trained the IBM India team in Hyderabad that took over my work, together with a colleague, and handed over the e-business applications
+stack:
+  - Struts
+  - Hibernate
+  - XML/XSL
+  - Lucene
+  - Oracle DB
+  - WebSphere MQ

@@ -14,4 +14,5 @@ const { data } = Astro.props
   {data.about.description.trim().split(/\n{2,}/).map((paragraph) => (
     <p class="text-sm text-(--color-text-muted) leading-relaxed" set:html={renderInlineMarkdown(paragraph)} />
   ))}
+  <a href="/about" data-astro-prefetch class="mt-auto self-start font-mono text-sm text-(--color-accent) hover:underline underline-offset-4">More about me &rarr;</a>
 </div>

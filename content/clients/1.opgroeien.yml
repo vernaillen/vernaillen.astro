@@ -1,0 +1,26 @@
+order: 1
+featured: true
+current: true
+client: Opgroeien / Kind & Gezin
+sector: Government
+period: 2014 – 2017, 2019 – present
+role: Full Stack Java Lead Developer / AI Engineer
+summary: The citizen portal of Kind & Gezin, now part of the Flemish agency Opgroeien. Parents use it to make and follow up appointments at the consultation bureaus, and to create the income-rate certificate (attest inkomenstarief) that sets what they pay for childcare. More than ten integration projects across two engagements.
+highlights:
+  - "2014 – 2017: developed the citizen portal on Liferay Portal"
+  - "2019 – present: lead developer for the migration of that portal to Spring Boot microservices and Angular"
+  - Set up and maintain the Jenkins CI/CD pipelines and the Helm charts that build the services and deploy them to Kubernetes
+  - Built and maintained SOAP and REST integrations with childcare organisations, Zorginspectie, Burgerprofiel and MAGDA, the Flemish government's data-sharing platform
+  - Integrated the portal with internal systems, including the application the nurses work in and the central client and address registers
+  - As lead, follow up the development work of the Java team and advise on technical decisions
+  - Building an AI harness and skills for AI-assisted development (in progress)
+stack:
+  - Spring Boot
+  - Microservices
+  - REST
+  - Angular
+  - Docker
+  - Kubernetes
+  - Helm
+  - Jenkins
+  - CI/CD

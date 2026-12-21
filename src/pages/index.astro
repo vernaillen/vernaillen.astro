@@ -10,13 +10,17 @@ import Blog from '../components/home/Blog.astro'
 import Testimonials from '../components/home/Testimonials.astro'
 import Faq from '../components/home/Faq.astro'
 import Toolbox from '../components/Toolbox.astro'
+import ClientWork from '../components/ClientWork.astro'
 import SectionHeading from '../components/SectionHeading.astro'
+import { socialLinks } from '../lib/site'
 import type { IndexPage, ToolboxPage } from '../content.config'
 
 const page = await getEntry('pages', 'index')
 const data = page!.data as IndexPage
 const toolboxPage = await getEntry('pages', 'toolbox')
 const toolbox = toolboxPage!.data as ToolboxPage
+
+const linkedIn = socialLinks.find((link) => link.label === 'LinkedIn')
 
 const posts = (await getCollection('blog'))
   .sort((a, b) => b.data.date.valueOf() - a.data.date.valueOf())
@@ -28,12 +32,20 @@ const posts = (await getCollection('blog'))
 
   <Stats data={data} />
 
+  <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-20 lg:py-28 section-divider">
+    <Testimonials data={data} />
+  </div>
+
   <Reveal class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-20 lg:py-28 flex flex-col gap-8 section-divider">
-    <div class="flex flex-col sm:flex-row sm:items-end sm:justify-between gap-3">
-      <SectionHeading title={toolbox.title} description={toolbox.description} />
-      <a href="/about#toolbox" data-astro-prefetch class="shrink-0 font-mono text-sm text-(--color-accent) hover:underline underline-offset-4">Full toolbox &rarr;</a>
-    </div>
+    <SectionHeading title="Selected Client Work" description="Portals and integrations for government and large organisations." />
+    <ClientWork compact />
+    <a href="/projects" data-astro-prefetch class="self-start font-mono text-sm text-(--color-accent) hover:underline underline-offset-4">All projects &rarr;</a>
+  </Reveal>
+
+  <Reveal class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-20 lg:py-28 flex flex-col gap-8 section-divider">
+    <SectionHeading title={toolbox.title} description={toolbox.description} />
     <Toolbox data={toolbox} compact />
+    <a href="/about#toolbox" data-astro-prefetch class="self-start font-mono text-sm text-(--color-accent) hover:underline underline-offset-4">Full toolbox &rarr;</a>
   </Reveal>
 
   <Reveal class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-20 lg:py-28 grid gap-16 lg:grid-cols-2 lg:gap-12 section-divider">
@@ -46,10 +58,14 @@ const posts = (await getCollection('blog'))
   </div>
 
   <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-20 lg:py-28 section-divider">
-    <Testimonials data={data} />
-  </div>
-
-  <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-20 lg:py-28 section-divider">
     <Faq data={data} />
   </div>
+
+  <Reveal class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-16 flex flex-col items-center gap-3 text-center section-divider">
+    <p class="text-(--color-text-muted)">Want the details behind the summary?</p>
+    <div class="flex flex-wrap justify-center gap-x-6 gap-y-2 font-mono text-sm">
+      <a href="/projects" data-astro-prefetch class="text-(--color-accent) hover:underline underline-offset-4">Read the case studies &rarr;</a>
+      <a href={linkedIn?.href} target="_blank" rel="noopener noreferrer" class="text-(--color-accent) hover:underline underline-offset-4">Connect on LinkedIn &rarr;</a>
+    </div>
+  </Reveal>
 </Base>

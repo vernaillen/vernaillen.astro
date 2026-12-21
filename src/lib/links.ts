@@ -9,8 +9,8 @@ export const navLinks: NavLink[] = [
   { label: 'Home', href: '/', icon: 'i-lucide-home' },
   { label: 'Projects', href: '/projects', icon: 'i-lucide-folder' },
   { label: 'Open Source', href: '/open-source', icon: 'i-simple-icons-github' },
-  { label: 'Blog', href: '/blog', icon: 'i-lucide-file-text', activePrefix: '/blog' },
   { label: 'Career', href: '/career', icon: 'i-lucide-briefcase' },
+  { label: 'Blog', href: '/blog', icon: 'i-lucide-file-text', activePrefix: '/blog' },
   { label: 'About', href: '/about', icon: 'i-lucide-user' },
 ]
 
