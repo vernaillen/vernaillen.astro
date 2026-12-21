@@ -38,12 +38,17 @@ const cardImages = await Promise.all(
       ))}
     </div>
 
-    <div class="flex flex-col gap-8 pt-16">
-      <SectionHeading title="Client Work" description="Portals and integrations for government and large organisations." />
+    <nav aria-label="On this page" class="flex flex-wrap gap-x-6 gap-y-2 pt-6 font-mono text-sm">
+      <a href="#client-work" class="text-(--color-accent) hover:underline underline-offset-4">Client work &darr;</a>
+      <a href="#side-projects" class="text-(--color-accent) hover:underline underline-offset-4">Side projects &darr;</a>
+    </nav>
+
+    <div id="client-work" class="flex scroll-mt-24 flex-col gap-8 pt-16">
+      <SectionHeading title="Client Work" description="Newest first. Earlier projects are shown in short form." />
       <ClientWork />
     </div>
 
-    <div class="pt-20">
+    <div id="side-projects" class="scroll-mt-24 pt-20">
       <SectionHeading title="Side Projects & Open Source" description="Tools and experiments I build in my own time." />
     </div>
     <div class="flex flex-col gap-16 pt-10">

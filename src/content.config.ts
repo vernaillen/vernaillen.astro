@@ -65,7 +65,8 @@ const projects = defineCollection({
   }),
 })
 
-// Client case studies, shown in `order` on /projects; the home page shows the `featured` ones.
+// Client case studies, shown in `order` on /projects. The `featured` ones are on the
+// home page and show their highlights open; the rest fold them.
 const clients = defineCollection({
   loader: glob({
     pattern: '*.yml',
